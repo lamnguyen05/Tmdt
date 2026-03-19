@@ -1,0 +1,9 @@
+:root {
+  --label-colorslc-l-secondary: rgba(60, 60, 67, 0.6);
+  --default-size-body-font-family: "SF Pro Text", Helvetica;
+  --default-size-body-font-weight: 400;
+  --default-size-body-font-size: 17px;
+  --default-size-body-letter-spacing: -0.40799999237060547px;
+  --default-size-body-line-height: 22px;
+  --default-size-body-font-style: normal;
+}

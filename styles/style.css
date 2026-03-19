@@ -1,0 +1,1693 @@
+.desktop {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 3358px;
+  position: relative;
+}
+
+.desktop .shop-by-sport {
+  position: absolute;
+  top: 1921px;
+  left: 65px;
+  width: 1316px;
+  height: 740px;
+}
+
+.desktop .tennis {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  top: 122px;
+  left: 904px;
+}
+
+.desktop .cover {
+  position: relative;
+  width: 412px;
+  height: 481px;
+}
+
+.desktop .text {
+  display: flex;
+  flex-direction: column;
+  width: 412px;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.desktop .text-wrapper {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #151313;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .div {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .basketball {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  top: 122px;
+  left: 452px;
+}
+
+.desktop .football {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  top: 122px;
+  left: 0;
+}
+
+.desktop .text-2 {
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop .shop-by-sport-2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 40px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-2 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #151313;
+  font-size: 60px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .icon-arrow {
+  position: absolute;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 170px;
+  height: 64px;
+}
+
+.desktop .icon-arrow img {
+  width: autopx;
+  height: 44px;
+  object-fit: contain;
+}
+
+.desktop .image {
+  left: 0;
+  width: 736px;
+  aspect-ratio: 0.81;
+  position: absolute;
+  top: 208px;
+  height: 911px;
+  object-fit: cover;
+}
+
+.desktop .img {
+  left: 727px;
+  width: 713px;
+  aspect-ratio: 0.8;
+  position: absolute;
+  top: 208px;
+  height: 911px;
+  object-fit: cover;
+}
+
+.desktop .new-arrivals {
+  position: absolute;
+  top: 1196px;
+  left: 60px;
+  width: 1320px;
+  height: 526px;
+}
+
+.desktop .list-items {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  top: 123px;
+  left: 0;
+}
+
+.desktop .div-2 {
+  position: relative;
+  width: 300px;
+  height: 404px;
+}
+
+.desktop .text-3 {
+  position: absolute;
+  top: 316px;
+  left: 0;
+  width: 305px;
+  height: 88px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop .p {
+  width: 299px;
+  height: 24px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-3 {
+  width: 116px;
+  height: 24px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #838383;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-4 {
+  width: 83px;
+  height: 24px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .image-2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 300px;
+}
+
+.desktop .text-4 {
+  position: absolute;
+  top: 316px;
+  left: 0;
+  width: 251px;
+  height: 88px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop .text-wrapper-5 {
+  width: 245px;
+  height: 24px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-6 {
+  width: 146px;
+  height: 24px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #838383;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-7 {
+  width: 81px;
+  height: 24px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-5 {
+  position: absolute;
+  top: 316px;
+  left: 0;
+  width: 224px;
+  height: 88px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop .text-wrapper-8 {
+  width: 218px;
+  height: 24px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-9 {
+  width: 126px;
+  height: 24px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #838383;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-10 {
+  width: 82px;
+  height: 24px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-6 {
+  position: absolute;
+  top: 316px;
+  left: 0;
+  width: 282px;
+  height: 88px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop .text-wrapper-11 {
+  width: 276px;
+  height: 24px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-12 {
+  width: 127px;
+  height: 24px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #838383;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-13 {
+  position: absolute;
+  top: 16px;
+  left: 1196px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+
+.desktop .text-wrapper-14 {
+  position: absolute;
+  top: 8px;   /* chỉnh cao thấp */
+  left: 0;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #151313;
+  font-size: 60px;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .icon-arrow-2 {
+  margin-left: 100px;
+  margin-top:5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.desktop .icon-arrow-2 img {
+  width: auto;
+  height: 44px;
+  object-fit: contain;
+}
+.desktop .footer {
+  display: flex;
+  flex-direction: column;
+  width: 1408px;
+  align-items: flex-start;
+  gap: 112px;
+  padding: 0px 44px;
+  position: absolute;
+  right: 32px;
+  bottom: 6px;
+  background-color: transparent;
+}
+
+.desktop .line {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 7px;
+  object-fit: cover;
+}
+
+.desktop .div-3 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.desktop .div-4 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.desktop .text-wrapper-15 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #323232;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-16 {
+  width: fit-content;
+  white-space: nowrap;
+  position: relative;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-17 {
+  position: relative;
+  width: 181px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group {
+  position: relative;
+  width: 145.94px;
+  height: 18px;
+}
+
+.desktop .localisation {
+  display: inline-flex;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.desktop .vector {
+  position: relative;
+  width: 16px;
+  height: 23.05px;
+}
+
+.desktop .text-wrapper-18 {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-19 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 54px;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-20 {
+  width: 102px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-21 {
+  width: 105px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-22 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 130px;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-23 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 151px;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .privacy-cookie {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 179px;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-24 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 122px;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .header {
+  display: flex;
+  flex-direction: column;
+  width: 1440px;
+  align-items: flex-start;
+  gap: 12px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: transparent;
+}
+
+.desktop .head-top {
+  display: flex;
+  width: 1440px;
+  height: 60px;
+  align-items: flex-start;
+  gap: 54px;
+  padding: 20px 24px 22px 1278px;
+  position: relative;
+  background-color: #e8e8e8;
+}
+
+.desktop .text-wrapper-25 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .menu {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 84px;
+}
+
+.desktop .nike-icon-mark {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 116px;
+  height: 64px;
+  object-fit: cover;
+}
+
+.desktop .menu-2 {
+  position: absolute;
+  top: 23px;
+  left: 288px;
+  width: 547px;
+  height: 33px;
+  display: flex;
+  gap: 97px;
+}
+
+.desktop .text-wrapper-26 {
+  margin-top: -1px;
+  width: 56px;
+  height: 33px;
+  margin-left: -1px;
+  -webkit-text-stroke: 1px #0000004c;
+  font-family: "Lustria-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 26px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-27 {
+  margin-top: -1px;
+  width: 97px;
+  height: 33px;
+  -webkit-text-stroke: 1px #0000004c;
+  font-family: "Lustria-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 26px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-28 {
+  margin-top: 2px;
+  width: 53px;
+  height: 30px;
+  -webkit-text-stroke: 1px #0000004c;
+  font-family: "Karla-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 26px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-29 {
+  margin-top: -1px;
+  width: 50px;
+  height: 33px;
+  -webkit-text-stroke: 1px #0000004c;
+  font-family: "Lustria-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 26px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .search {
+  position: absolute;
+  top: 13px;
+  left: 997px;
+  width: 289px;
+  height: 50px;
+  display: flex;
+  gap: 10px;
+  background-color: #efefef;
+  border-radius: 30px;
+}
+
+.desktop .magnifyingglass {
+  margin-top: 11px;
+  width: 28px;
+  height: 28px;
+  margin-left: 19px;
+  display: flex;
+}
+
+.desktop .magnifyingglass-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  width: 28px;
+  font-family: "SF Pro Display-Medium", Helvetica;
+  font-weight: 500;
+  color: var(--label-colorslc-l-secondary);
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+}
+
+.desktop .placeholder-label {
+  margin-top: 14px;
+  width: 100px;
+  height: 22px;
+  font-family: var(--default-size-body-font-family);
+  font-weight: var(--default-size-body-font-weight);
+  color: var(--label-colorslc-l-secondary);
+  font-size: var(--default-size-body-font-size);
+  letter-spacing: var(--default-size-body-letter-spacing);
+  line-height: var(--default-size-body-line-height);
+  font-style: var(--default-size-body-font-style);
+}
+
+.desktop .icon {
+  position: absolute;
+  top: 22px;
+  left: 1302px;
+  width: 91px;
+  height: 36px;
+  display: flex;
+  gap: 32px;
+}
+
+.desktop .icon img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.desktop .fi-rr-shopping-bag {
+  position: absolute;
+  right: -10px;
+  bottom: 1px;
+  
+}
+
+
+.desktop .rectangle {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 60px;
+  background-color: #e8e8e8;
+}
+/* =============================================
+   Original style.css content injected below
+   ============================================= */
+
+.desktop {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 3358px;
+  position: relative;
+}
+
+.desktop .shop-by-sport {
+  position: absolute;
+  top: 1921px;
+  left: 65px;
+  width: 1316px;
+  height: 740px;
+}
+
+.desktop .tennis {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  top: 122px;
+  left: 904px;
+}
+
+.desktop .cover {
+  position: relative;
+  width: 412px;
+  height: 481px;
+}
+
+.desktop .text {
+  display: flex;
+  flex-direction: column;
+  width: 412px;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.desktop .text-wrapper {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #151313;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .div {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .basketball {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  top: 122px;
+  left: 452px;
+}
+
+.desktop .football {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  top: 122px;
+  left: 0;
+}
+
+.desktop .text-2 {
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop .shop-by-sport-2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 40px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-2 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #151313;
+  font-size: 60px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .icon-arrow {
+  position: relative;
+  width: 114px;
+  height: 52px;
+}
+
+/* Hero images section */
+.desktop .hero-images {
+  position: absolute;
+  top: 21px;
+  left: 0;
+  width: 100%;
+  display: flex;
+}
+
+.desktop .image {
+  left: 0;
+  width: 736px;
+  aspect-ratio: 0.81;
+  position: absolute;
+  top: 208px;
+  height: 911px;
+  object-fit: cover;
+}
+
+.desktop .img {
+  left: 727px;
+  width: 713px;
+  aspect-ratio: 0.8;
+  position: absolute;
+  top: 208px;
+  height: 911px;
+  object-fit: cover;
+}
+
+.desktop .new-arrivals {
+  position: absolute;
+  top: 1196px;
+  left: 60px;
+  width: 1320px;
+  height: 526px;
+}
+
+.desktop .list-items {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  top: 123px;
+  left: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.desktop .div-2 {
+  position: relative;
+  width: 300px;
+  height: 404px;
+}
+
+/* Product card styles */
+.desktop .product-card {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.desktop .product-card a {
+  display: block;
+}
+
+.desktop .text-3 {
+  position: absolute;
+  top: 316px;
+  left: 0;
+  width: 305px;
+  height: 88px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop .p {
+  width: 299px;
+  height: 24px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.desktop .text-wrapper-3 {
+  width: 116px;
+  height: 24px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #838383;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-4 {
+  width: 83px;
+  height: 24px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .image-2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 300px;
+}
+
+.desktop .text-4 {
+  position: absolute;
+  top: 316px;
+  left: 0;
+  width: 251px;
+  height: 88px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop .text-wrapper-5 {
+  width: 245px;
+  height: 24px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.desktop .text-wrapper-6 {
+  width: 146px;
+  height: 24px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #838383;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-7 {
+  width: 81px;
+  height: 24px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-5 {
+  position: absolute;
+  top: 316px;
+  left: 0;
+  width: 224px;
+  height: 88px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop .text-wrapper-8 {
+  width: 218px;
+  height: 24px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.desktop .text-wrapper-9 {
+  width: 126px;
+  height: 24px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #838383;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-10 {
+  width: 82px;
+  height: 24px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-6 {
+  position: absolute;
+  top: 316px;
+  left: 0;
+  width: 282px;
+  height: 88px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.desktop .text-wrapper-11 {
+  width: 276px;
+  height: 24px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.desktop .text-wrapper-12 {
+  width: 127px;
+  height: 24px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #838383;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-13 {
+  position: absolute;
+  top: 16px;
+  left: 1196px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #151313;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.desktop .icon-arrow-2 {
+  position: absolute;
+  width: 114px;
+  height: 52px;
+  top: 2px;
+  left: 359px;
+}
+
+.desktop .text-wrapper-14 {
+  
+  position: absolute;
+  top: 1px;
+  left: 0;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #151313;
+  font-size: 60px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .footer {
+  display: flex;
+  flex-direction: column;
+  width: 1408px;
+  align-items: flex-start;
+  gap: 112px;
+  padding: 0px 44px;
+  position: absolute;
+  right: 32px;
+  bottom: 6px;
+  background-color: transparent;
+}
+
+.desktop .line {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 7px;
+  object-fit: cover;
+}
+
+.desktop .div-3 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.desktop .div-4 {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.desktop .text-wrapper-15 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #323232;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-16 {
+  width: fit-content;
+  white-space: nowrap;
+  position: relative;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-17 {
+  position: relative;
+  width: 181px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group {
+  position: relative;
+  width: 145.94px;
+  height: 18px;
+}
+
+.desktop .localisation {
+  display: inline-flex;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.desktop .vector {
+  position: relative;
+  width: 16px;
+  height: 23.05px;
+}
+
+.desktop .text-wrapper-18 {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-19 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 54px;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-20 {
+  width: 102px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-21 {
+  width: 105px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-22 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 130px;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-23 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 151px;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .privacy-cookie {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 179px;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-24 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 122px;
+  margin-top: -1.00px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #0e0e0e;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .header {
+  display: flex;
+  flex-direction: column;
+  width: 1440px;
+  align-items: flex-start;
+  gap: 12px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: transparent;
+}
+
+.desktop .head-top {
+  display: flex;
+  width: 1440px;
+  height: 60px;
+  align-items: flex-start;
+  gap: 54px;
+  padding: 20px 24px 22px 1278px;
+  position: relative;
+  background-color: #e8e8e8;
+}
+
+/* Utility nav inside head-top */
+.desktop .head-top-nav {
+  display: flex;
+  align-items: center;
+  gap: 54px;
+}
+
+.desktop .text-wrapper-25 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.desktop .menu {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 84px;
+}
+
+.desktop .nike-icon-mark {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 116px;
+  height: 64px;
+  object-fit: cover;
+}
+
+.desktop .menu-2 {
+  position: absolute;
+  top: 23px;
+  left: 288px;
+  width: 547px;
+  height: 33px;
+  display: flex;
+  gap: 97px;
+}
+
+.desktop .text-wrapper-26 {
+  margin-top: -1px;
+  width: 56px;
+  height: 33px;
+  margin-left: -1px;
+  -webkit-text-stroke: 1px #0000004c;
+  font-family: "Lustria-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 26px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: none;
+}
+
+.desktop .text-wrapper-27 {
+  margin-top: -1px;
+  width: 97px;
+  height: 33px;
+  -webkit-text-stroke: 1px #0000004c;
+  font-family: "Lustria-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 26px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: none;
+}
+
+.desktop .text-wrapper-28 {
+  margin-top: 2px;
+  width: 53px;
+  height: 30px;
+  -webkit-text-stroke: 1px #0000004c;
+  font-family: "Karla-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 26px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.desktop .text-wrapper-29 {
+  margin-top: -1px;
+  width: 50px;
+  height: 33px;
+  -webkit-text-stroke: 1px #0000004c;
+  font-family: "Lustria-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 26px;
+  letter-spacing: 0;
+  line-height: normal;
+  text-decoration: none;
+}
+
+.desktop .search {
+  position: absolute;
+  top: 13px;
+  left: 997px;
+  width: 289px;
+  height: 50px;
+  display: flex;
+  gap: 10px;
+  background-color: #efefef;
+  border-radius: 30px;
+  align-items: center;
+}
+
+.desktop .magnifyingglass {
+  margin-top: 0;
+  width: 28px;
+  height: 28px;
+  margin-left: 19px;
+  display: flex;
+  flex-shrink: 0;
+}
+
+.desktop .magnifyingglass-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  width: 28px;
+  font-family: "SF Pro Display-Medium", Helvetica;
+  font-weight: 500;
+  color: var(--label-colorslc-l-secondary);
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 50px;
+  white-space: nowrap;
+}
+
+.desktop .placeholder-label {
+  position: absolute;
+  left: 60px;
+  bottom: 13px;
+  width: 100px;
+  height: 22px;
+  font-family: var(--default-size-body-font-family);
+  font-weight: var(--default-size-body-font-weight);
+  color: var(--label-colorslc-l-secondary);
+  font-size: var(--default-size-body-font-size);
+  letter-spacing: var(--default-size-body-letter-spacing);
+  line-height: var(--default-size-body-line-height);
+  font-style: var(--default-size-body-font-style);
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 0;
+}
+
+.desktop .placeholder-label::placeholder {
+  color: var(--label-colorslc-l-secondary);
+}
+
+.desktop .icon {
+  position: absolute;
+  top: 22px;
+  left: 1307px;
+  width: 91px;
+  height: 36px;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+/* Icon buttons reset */
+.desktop .icon-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.desktop .ios-icon-heart {
+  width: 36px;
+  height: 36px;
+}
+
+.desktop .fi-rr-shopping-bag {
+  margin-top: 7px;
+  width: 36px;
+  height: 36px;
+}
+
+.desktop .rectangle {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 60px;
+  background-color: #e8e8e8;
+}
+
+/* Screen reader only utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
